@@ -1,4 +1,4 @@
-import MatrixRain from './components/MatrixRain';
+import CyberIncident from './components/CyberIncident';
 import LoadingScreen from './components/LoadingScreen';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -58,7 +58,7 @@ const App = () => {
   return (
     <div className="relative">
       <LoadingScreen />
-      <MatrixRain />
+      <CyberIncident />
       <div className="scan-line-overlay" />
 
       <Navbar activePage={activePage} setActivePage={navigateTo} />
